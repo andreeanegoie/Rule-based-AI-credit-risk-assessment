@@ -1,0 +1,281 @@
+ID,Age,Sex,Job,Housing,Saving accounts,Checking account,Credit amount,Duration,Purpose,Risk,Predicted Risk,Rule Triggered
+981,22,female,2,own,little,moderate,1670,9,radio/TV,bad,good,Default: No rule matched
+1346,23,female,2,own,little,,1943,18,repairs,bad,good,Default: No rule matched
+880,25,female,2,rent,little,little,1882,18,radio/TV,bad,bad,R3: Low checking account category
+1285,24,male,2,own,little,little,9271,36,car,bad,bad,R1: High credit amount
+701,42,male,2,own,little,little,3446,36,furniture/equipment,bad,bad,R3: Low checking account category
+490,29,male,2,own,little,moderate,1103,12,radio/TV,good,good,R5: Small credit amount
+564,24,female,2,own,little,little,4272,20,furniture/equipment,good,bad,R3: Low checking account category
+608,40,female,2,own,quite rich,,7678,36,furniture/equipment,good,bad,R1: High credit amount
+177,25,male,2,own,little,,1258,24,business,good,good,R5: Small credit amount
+1330,28,female,2,rent,quite rich,moderate,4113,24,car,bad,good,Default: No rule matched
+888,36,male,2,rent,little,little,7297,60,business,bad,bad,R2: Long loan duration
+678,40,male,1,own,little,little,3939,11,car,good,bad,R3: Low checking account category
+210,26,male,2,own,little,little,4788,48,car,good,bad,R2: Long loan duration
+516,29,female,0,own,,moderate,3990,36,domestic appliances,good,good,Default: No rule matched
+280,21,female,2,rent,,,1126,18,radio/TV,good,good,R5: Small credit amount
+1018,26,male,2,own,little,little,759,12,car,bad,bad,R3: Low checking account category
+318,23,male,1,rent,quite rich,,660,6,repairs,good,good,R5: Small credit amount
+739,52,male,3,own,,moderate,6468,12,radio/TV,bad,good,Default: No rule matched
+594,43,male,2,own,,,4042,24,car,good,good,Default: No rule matched
+312,46,male,2,own,rich,,1149,18,radio/TV,good,good,R4: Rich savings category
+607,24,female,2,rent,little,little,652,12,furniture/equipment,good,bad,R3: Low checking account category
+1178,24,male,2,free,little,little,4605,48,car,bad,bad,R2: Long loan duration
+1247,42,male,3,free,little,little,7763,48,car,bad,bad,R1: High credit amount
+496,32,female,2,own,little,moderate,2528,27,business,good,good,Default: No rule matched
+939,43,male,2,free,little,little,1333,24,car,bad,bad,R3: Low checking account category
+1045,24,female,2,own,little,little,3190,18,radio/TV,bad,bad,R3: Low checking account category
+1105,28,female,2,rent,moderate,moderate,2631,15,car,bad,good,Default: No rule matched
+289,32,male,2,rent,moderate,moderate,11760,39,education,good,bad,R1: High credit amount
+448,38,male,1,own,little,moderate,1308,15,repairs,good,good,R5: Small credit amount
+160,64,female,2,own,little,,1364,10,car,good,good,R5: Small credit amount
+110,39,female,2,own,little,little,860,6,car,good,bad,R3: Low checking account category
+344,36,male,3,own,,,1238,6,education,good,good,R5: Small credit amount
+1185,33,female,2,own,little,little,1131,18,furniture/equipment,bad,bad,R3: Low checking account category
+1163,53,male,3,free,little,little,7865,12,furniture/equipment,bad,bad,R1: High credit amount
+1210,30,female,3,own,little,moderate,5096,48,furniture/equipment,bad,bad,R2: Long loan duration
+1172,43,male,2,own,little,moderate,4057,24,furniture/equipment,bad,good,Default: No rule matched
+1215,29,male,3,rent,moderate,moderate,9034,36,furniture/equipment,bad,bad,R1: High credit amount
+264,36,male,2,own,little,,1542,12,business,good,good,Default: No rule matched
+1288,48,male,2,own,little,little,1082,12,car,bad,bad,R3: Low checking account category
+525,23,female,2,rent,little,little,2511,15,car,good,bad,R3: Low checking account category
+592,28,male,2,own,little,,1249,24,car,good,good,R5: Small credit amount
+1394,54,male,3,own,rich,,4591,24,business,bad,good,R4: Rich savings category
+456,28,female,2,own,little,moderate,4221,30,business,good,good,Default: No rule matched
+127,36,male,2,own,quite rich,,909,36,car,good,good,R5: Small credit amount
+568,65,male,2,own,,,930,12,radio/TV,good,good,R5: Small credit amount
+1070,32,male,2,own,little,little,1938,24,radio/TV,bad,bad,R3: Low checking account category
+205,50,male,2,own,little,,1574,12,furniture/equipment,good,good,Default: No rule matched
+604,27,female,2,own,little,little,2389,18,radio/TV,good,bad,R3: Low checking account category
+1093,26,female,3,own,little,,10974,36,furniture/equipment,bad,bad,R1: High credit amount
+997,32,female,1,own,moderate,moderate,931,6,car,bad,good,R5: Small credit amount
+1352,25,female,1,own,little,moderate,1355,24,car,bad,good,R5: Small credit amount
+152,55,male,2,own,rich,,1413,12,car,good,good,R4: Rich savings category
+974,21,male,1,rent,little,little,1987,24,radio/TV,bad,bad,R3: Low checking account category
+1392,27,male,2,own,rich,moderate,10961,48,radio/TV,bad,bad,R1: High credit amount
+16,44,male,2,own,moderate,moderate,1804,12,car,good,good,Default: No rule matched
+119,48,male,2,own,moderate,little,1288,9,repairs,good,bad,R3: Low checking account category
+49,48,male,2,own,,,5190,27,repairs,good,good,Default: No rule matched
+680,43,male,1,own,little,,7393,24,car,good,good,Default: No rule matched
+1060,23,female,2,own,little,little,448,6,education,bad,bad,R3: Low checking account category
+1307,21,female,2,rent,little,,2570,27,car,bad,good,Default: No rule matched
+13,48,male,2,own,little,,2134,9,car,good,good,Default: No rule matched
+610,26,male,2,own,moderate,little,1382,24,business,good,bad,R3: Low checking account category
+269,33,male,2,own,little,,6070,18,radio/TV,good,good,Default: No rule matched
+1378,24,male,2,own,little,little,9271,36,car,bad,bad,R1: High credit amount
+190,55,female,2,own,little,little,1603,24,radio/TV,good,bad,R3: Low checking account category
+26,33,female,3,own,little,rich,1474,12,furniture/equipment,good,good,R5: Small credit amount
+884,41,male,1,own,little,moderate,888,12,car,bad,good,R5: Small credit amount
+1016,34,male,2,own,little,little,3965,42,radio/TV,bad,bad,R2: Long loan duration
+1053,39,male,3,rent,little,little,3345,24,furniture/equipment,bad,bad,R3: Low checking account category
+665,40,male,0,own,little,moderate,3590,18,business,good,good,Default: No rule matched
+220,32,male,2,own,rich,moderate,2745,21,furniture/equipment,good,good,R4: Rich savings category
+892,24,male,2,own,little,little,9271,36,car,bad,bad,R1: High credit amount
+643,25,female,2,own,,moderate,2991,30,radio/TV,good,good,Default: No rule matched
+894,29,female,2,own,little,moderate,959,9,furniture/equipment,bad,good,R5: Small credit amount
+766,27,male,2,own,little,little,5998,40,education,bad,bad,R2: Long loan duration
+1025,32,male,2,own,little,,1530,18,car,bad,good,Default: No rule matched
+1325,22,female,2,own,little,moderate,5951,48,radio/TV,bad,bad,R2: Long loan duration
+980,22,male,2,own,little,little,2462,18,furniture/equipment,bad,bad,R3: Low checking account category
+1100,26,male,3,own,little,,4463,36,radio/TV,bad,good,Default: No rule matched
+397,23,female,2,own,,,996,12,repairs,good,good,R5: Small credit amount
+1082,21,female,2,rent,moderate,moderate,3441,30,furniture/equipment,bad,good,Default: No rule matched
+9,28,female,2,rent,little,little,1403,15,car,good,bad,R3: Low checking account category
+914,42,male,3,own,little,,2292,12,business,bad,good,Default: No rule matched
+495,41,male,2,own,moderate,moderate,2503,30,business,good,good,Default: No rule matched
+328,29,female,2,own,little,,518,6,radio/TV,good,good,R5: Small credit amount
+1361,33,female,2,rent,little,little,3966,18,car,bad,bad,R3: Low checking account category
+138,31,male,2,own,little,,1360,15,radio/TV,good,good,R5: Small credit amount
+827,54,male,2,own,little,little,3051,48,domestic appliances,bad,bad,R2: Long loan duration
+478,31,male,1,own,moderate,moderate,9857,36,business,good,bad,R1: High credit amount
+599,28,male,2,free,little,,3343,15,furniture/equipment,good,good,Default: No rule matched
+293,39,male,2,own,little,,1473,18,radio/TV,good,good,R5: Small credit amount
+454,22,male,2,free,little,little,3973,14,car,good,bad,R3: Low checking account category
+72,61,female,2,own,,,2012,12,education,good,good,Default: No rule matched
+588,28,male,1,own,little,,2993,21,car,good,good,Default: No rule matched
+450,32,male,3,own,little,little,1880,18,radio/TV,good,bad,R3: Low checking account category
+1003,34,male,2,own,little,little,6999,48,radio/TV,bad,bad,R2: Long loan duration
+935,29,male,2,own,little,little,5179,36,furniture/equipment,bad,bad,R3: Low checking account category
+550,60,male,3,own,,moderate,6468,20,car,good,good,Default: No rule matched
+748,20,male,2,own,moderate,little,674,12,radio/TV,bad,bad,R3: Low checking account category
+173,39,male,2,own,little,little,2522,30,radio/TV,good,bad,R3: Low checking account category
+1393,30,female,3,own,little,moderate,5096,48,furniture/equipment,bad,bad,R2: Long loan duration
+308,47,male,1,own,little,moderate,958,12,car,good,good,R5: Small credit amount
+61,47,male,2,own,quite rich,,1213,15,radio/TV,good,good,R5: Small credit amount
+96,34,male,3,own,little,moderate,1860,12,car,good,good,Default: No rule matched
+931,25,female,2,own,,moderate,2762,12,furniture/equipment,bad,good,Default: No rule matched
+1153,44,male,2,own,little,little,1553,18,furniture/equipment,bad,bad,R3: Low checking account category
+200,32,male,2,own,little,,2697,9,radio/TV,good,good,Default: No rule matched
+253,23,female,0,rent,quite rich,moderate,3758,24,radio/TV,good,good,Default: No rule matched
+799,29,male,2,own,little,little,6887,36,education,bad,bad,R3: Low checking account category
+250,37,male,1,own,little,rich,3949,10,car,good,good,Default: No rule matched
+191,36,male,3,free,little,little,5302,18,car,good,bad,R3: Low checking account category
+875,55,male,2,free,rich,,1555,12,repairs,bad,good,R4: Rich savings category
+869,35,female,2,own,,little,1381,24,car,bad,bad,R3: Low checking account category
+584,21,female,2,own,,,886,12,radio/TV,good,good,R5: Small credit amount
+1381,31,male,2,own,,little,6350,30,furniture/equipment,bad,bad,R3: Low checking account category
+655,23,female,2,own,little,little,1498,12,radio/TV,good,bad,R3: Low checking account category
+301,35,male,3,own,little,,7253,33,car,good,good,Default: No rule matched
+612,29,male,1,own,little,little,3590,12,furniture/equipment,good,bad,R3: Low checking account category
+239,34,female,2,own,rich,,1525,24,car,good,good,R4: Rich savings category
+195,38,female,2,own,little,,1533,24,radio/TV,good,good,Default: No rule matched
+1075,24,male,2,free,little,little,4605,48,car,bad,bad,R2: Long loan duration
+326,55,female,3,own,,rich,1424,12,furniture/equipment,good,good,R5: Small credit amount
+7,61,male,1,own,rich,,3059,12,radio/TV,good,good,R4: Rich savings category
+752,29,female,2,own,little,little,3959,15,car,bad,bad,R3: Low checking account category
+960,42,male,2,free,little,moderate,6288,60,education,bad,bad,R2: Long loan duration
+1259,52,male,3,own,,moderate,6468,12,radio/TV,bad,good,Default: No rule matched
+1047,61,male,2,own,rich,moderate,1512,15,repairs,bad,good,R4: Rich savings category
+651,43,male,1,own,little,little,1344,12,car,good,bad,R3: Low checking account category
+20,42,female,2,rent,rich,rich,409,12,radio/TV,good,good,R4: Rich savings category
+489,50,male,2,rent,quite rich,,1236,6,car,good,good,R5: Small credit amount
+509,41,female,1,own,rich,,250,6,car,good,good,R4: Rich savings category
+1130,29,male,2,own,little,little,6887,36,education,bad,bad,R3: Low checking account category
+1199,34,male,1,own,little,little,11998,30,repairs,bad,bad,R1: High credit amount
+1149,66,male,1,own,quite rich,moderate,766,12,radio/TV,bad,good,R5: Small credit amount
+710,28,male,3,own,little,moderate,4249,30,car,bad,good,Default: No rule matched
+1389,34,male,2,own,little,little,6999,48,radio/TV,bad,bad,R2: Long loan duration
+1234,35,male,2,free,little,little,3386,12,car,bad,bad,R3: Low checking account category
+520,23,male,1,own,little,moderate,1048,10,radio/TV,good,good,R5: Small credit amount
+540,26,female,2,rent,,little,2812,24,car,good,bad,R3: Low checking account category
+1368,22,female,2,own,little,,1808,18,furniture/equipment,bad,good,Default: No rule matched
+418,36,male,2,rent,little,little,2799,9,car,good,bad,R3: Low checking account category
+872,21,male,1,rent,little,little,1987,24,radio/TV,bad,bad,R3: Low checking account category
+663,30,female,2,own,quite rich,moderate,8358,48,car,good,bad,R1: High credit amount
+1007,41,male,2,own,little,little,2712,36,furniture/equipment,bad,bad,R3: Low checking account category
+252,23,male,2,own,little,moderate,882,13,radio/TV,good,good,R5: Small credit amount
+437,22,female,2,rent,little,little,1858,12,furniture/equipment,good,bad,R3: Low checking account category
+1051,53,male,2,free,little,little,7119,48,furniture/equipment,bad,bad,R2: Long loan duration
+1170,25,female,2,rent,,little,1371,24,car,bad,bad,R3: Low checking account category
+5,53,male,2,own,quite rich,,2835,24,furniture/equipment,good,good,Default: No rule matched
+973,20,female,1,rent,little,moderate,2718,24,car,bad,good,Default: No rule matched
+1254,39,male,2,free,,rich,1271,15,radio/TV,bad,good,R5: Small credit amount
+1193,36,male,2,own,little,little,1372,12,car,bad,bad,R3: Low checking account category
+1208,47,male,1,own,little,little,1217,18,domestic appliances,bad,bad,R3: Low checking account category
+321,39,male,3,own,little,,1884,12,car,good,good,Default: No rule matched
+1398,47,male,1,own,little,little,1217,18,domestic appliances,bad,bad,R3: Low checking account category
+1341,21,male,2,rent,moderate,moderate,3031,45,radio/TV,bad,bad,R2: Long loan duration
+534,24,male,1,own,little,little,2214,12,radio/TV,good,bad,R3: Low checking account category
+1308,42,male,2,free,little,moderate,6288,60,education,bad,bad,R2: Long loan duration
+259,28,male,2,own,little,,776,12,radio/TV,good,good,R5: Small credit amount
+736,30,male,2,own,little,moderate,1056,18,car,bad,good,R5: Small credit amount
+890,28,male,2,rent,little,little,6199,12,radio/TV,bad,bad,R3: Low checking account category
+1061,21,male,2,rent,little,little,902,12,education,bad,bad,R3: Low checking account category
+575,43,male,3,own,little,little,15857,36,vacation/others,good,bad,R1: High credit amount
+954,39,female,2,own,little,moderate,1188,21,business,bad,good,R5: Small credit amount
+434,37,male,2,rent,little,little,3676,6,car,good,bad,R3: Low checking account category
+763,25,male,2,rent,moderate,moderate,1264,15,car,bad,good,R5: Small credit amount
+265,27,male,2,own,little,,3850,18,car,good,good,Default: No rule matched
+390,37,female,2,own,little,moderate,3612,18,furniture/equipment,good,good,Default: No rule matched
+785,31,male,1,own,little,little,3108,30,furniture/equipment,bad,bad,R3: Low checking account category
+1295,29,male,2,rent,little,little,11816,45,business,bad,bad,R1: High credit amount
+1355,36,male,2,rent,little,little,7297,60,business,bad,bad,R2: Long loan duration
+1195,23,female,3,rent,little,moderate,11560,24,car,bad,bad,R1: High credit amount
+672,47,male,2,own,little,moderate,2353,21,car,good,good,Default: No rule matched
+1349,23,male,0,own,,moderate,14555,6,car,bad,bad,R1: High credit amount
+1194,24,female,2,rent,rich,moderate,433,6,education,bad,good,R4: Rich savings category
+545,25,female,2,own,little,little,3509,18,radio/TV,good,bad,R3: Low checking account category
+780,24,female,2,rent,little,little,1207,24,car,bad,bad,R3: Low checking account category
+92,24,male,1,rent,little,,1768,12,furniture/equipment,good,good,Default: No rule matched
+524,28,male,1,own,little,little,1797,13,business,good,bad,R3: Low checking account category
+784,28,male,2,own,little,,2169,18,business,bad,good,Default: No rule matched
+775,30,male,3,own,little,little,1823,24,radio/TV,bad,bad,R3: Low checking account category
+801,23,female,2,rent,little,little,2406,30,furniture/equipment,bad,bad,R3: Low checking account category
+709,24,female,2,rent,rich,moderate,433,6,education,bad,good,R4: Rich savings category
+1245,31,male,1,own,little,moderate,1928,18,furniture/equipment,bad,good,Default: No rule matched
+1283,35,female,2,free,little,little,1198,6,education,bad,bad,R3: Low checking account category
+1294,24,male,2,own,little,little,9629,36,car,bad,bad,R1: High credit amount
+1027,44,male,2,own,little,little,1553,18,furniture/equipment,bad,bad,R3: Low checking account category
+374,37,female,2,own,little,little,609,6,car,good,bad,R3: Low checking account category
+192,57,female,1,free,little,,2748,12,education,good,good,Default: No rule matched
+21,34,male,2,own,little,moderate,2415,7,radio/TV,good,good,Default: No rule matched
+639,27,male,2,own,,moderate,3711,36,education,good,good,Default: No rule matched
+331,29,female,3,own,little,,2679,24,car,good,good,Default: No rule matched
+22,36,male,2,own,rich,moderate,1913,18,business,good,good,R4: Rich savings category
+1224,30,male,2,own,little,moderate,1056,18,car,bad,good,R5: Small credit amount
+581,38,male,2,free,,moderate,6681,48,business,good,bad,R2: Long loan duration
+1266,23,female,1,own,little,little,976,18,car,bad,bad,R3: Low checking account category
+488,28,male,2,own,little,,2284,24,radio/TV,good,good,Default: No rule matched
+1161,31,male,2,own,moderate,,3621,24,radio/TV,bad,good,Default: No rule matched
+1395,55,male,2,own,little,little,6872,24,furniture/equipment,bad,bad,R3: Low checking account category
+1272,30,female,2,own,moderate,,1864,18,education,bad,good,Default: No rule matched
+908,31,male,2,own,,little,6350,30,furniture/equipment,bad,bad,R3: Low checking account category
+475,37,male,2,free,,,2279,12,radio/TV,good,good,Default: No rule matched
+93,63,male,2,free,little,rich,781,10,car,good,good,R5: Small credit amount
+1328,43,male,2,rent,little,little,4843,12,car,bad,bad,R3: Low checking account category
+1319,23,female,1,rent,little,little,3234,24,furniture/equipment,bad,bad,R3: Low checking account category
+1072,32,female,3,own,little,moderate,18424,48,vacation/others,bad,bad,R1: High credit amount
+405,34,male,2,own,rich,,2578,24,radio/TV,good,good,R4: Rich savings category
+896,61,male,2,own,rich,moderate,1512,15,repairs,bad,good,R4: Rich savings category
+109,30,male,2,own,moderate,moderate,3566,48,business,good,bad,R2: Long loan duration
+125,36,male,2,own,quite rich,,1262,15,domestic appliances,good,good,R5: Small credit amount
+764,27,male,3,own,little,moderate,14027,60,car,bad,bad,R1: High credit amount
+867,42,female,2,own,little,moderate,3804,36,radio/TV,bad,good,Default: No rule matched
+196,25,male,2,own,,,999,24,radio/TV,good,good,R5: Small credit amount
+802,33,male,2,own,little,moderate,1245,18,radio/TV,bad,good,R5: Small credit amount
+67,30,male,3,own,moderate,little,2249,18,car,good,bad,R3: Low checking account category
+1033,31,male,2,rent,little,little,3161,24,business,bad,bad,R3: Low checking account category
+1076,46,male,2,own,little,little,697,12,car,bad,bad,R3: Low checking account category
+203,29,male,3,rent,moderate,,1901,24,radio/TV,good,good,Default: No rule matched
+357,26,male,2,rent,little,,3518,6,car,good,good,Default: No rule matched
+692,37,male,1,own,,,3565,12,education,good,good,Default: No rule matched
+70,20,male,2,rent,,rich,3617,24,furniture/equipment,good,good,Default: No rule matched
+180,26,male,2,own,little,rich,1925,24,furniture/equipment,good,good,Default: No rule matched
+216,46,male,3,own,,,7629,48,business,good,bad,R1: High credit amount
+1116,36,male,2,own,little,little,1372,12,car,bad,bad,R3: Low checking account category
+447,34,female,2,own,little,,1493,12,radio/TV,good,good,R5: Small credit amount
+212,49,female,2,own,little,moderate,1092,12,radio/TV,good,good,R5: Small credit amount
+751,57,male,3,free,little,moderate,14318,36,car,bad,bad,R1: High credit amount
+291,46,male,2,own,little,little,2348,36,furniture/equipment,good,bad,R3: Low checking account category
+62,24,female,1,rent,moderate,,1568,18,business,good,good,Default: No rule matched
+917,29,male,2,own,little,little,5179,36,furniture/equipment,bad,bad,R3: Low checking account category
+829,30,male,2,free,quite rich,little,3349,24,furniture/equipment,bad,bad,R3: Low checking account category
+149,43,male,2,own,little,,1935,12,furniture/equipment,good,good,Default: No rule matched
+626,38,male,1,own,little,little,2171,12,car,good,bad,R3: Low checking account category
+444,47,male,2,own,little,,1393,12,education,good,good,R5: Small credit amount
+103,35,male,2,own,,moderate,2728,15,radio/TV,good,good,Default: No rule matched
+1256,34,male,2,own,little,little,3965,42,radio/TV,bad,bad,R2: Long loan duration
+277,26,male,2,own,little,rich,1330,12,car,good,good,R5: Small credit amount
+6,35,male,3,rent,little,moderate,6948,36,car,good,good,Default: No rule matched
+28,37,male,2,own,little,rich,1225,10,domestic appliances,good,good,R5: Small credit amount
+926,33,male,2,own,little,moderate,1245,18,radio/TV,bad,good,R5: Small credit amount
+1152,31,male,2,own,,little,6350,30,furniture/equipment,bad,bad,R3: Low checking account category
+632,33,female,1,rent,,,2186,15,furniture/equipment,good,good,Default: No rule matched
+242,75,male,3,free,little,little,6615,24,car,good,bad,R3: Low checking account category
+1385,22,female,2,own,little,,1808,18,furniture/equipment,bad,good,Default: No rule matched
+1139,33,male,1,own,little,little,2579,12,car,bad,bad,R3: Low checking account category
+145,27,male,1,own,little,little,1168,12,car,good,bad,R3: Low checking account category
+811,34,female,1,free,little,moderate,1837,24,education,bad,good,Default: No rule matched
+823,66,male,1,own,quite rich,moderate,766,12,radio/TV,bad,good,R5: Small credit amount
+886,34,female,2,own,little,little,1842,36,car,bad,bad,R3: Low checking account category
+1169,26,male,3,own,little,,4463,36,radio/TV,bad,good,Default: No rule matched
+363,32,male,1,own,little,moderate,1301,18,radio/TV,good,good,R5: Small credit amount
+1148,23,male,1,own,little,moderate,1246,24,car,bad,good,R5: Small credit amount
+1217,21,female,2,rent,little,,2570,27,car,bad,good,Default: No rule matched
+1043,35,female,2,own,little,little,2439,24,radio/TV,bad,bad,R3: Low checking account category
+387,26,male,2,own,moderate,,1311,24,radio/TV,good,good,R5: Small credit amount
+634,42,male,2,free,,,10477,36,car,good,bad,R1: High credit amount
+136,65,male,2,own,little,little,571,21,car,good,bad,R3: Low checking account category
+1386,30,male,3,own,moderate,moderate,1919,30,radio/TV,bad,good,Default: No rule matched
+499,37,male,1,own,little,moderate,2118,9,radio/TV,good,good,Default: No rule matched
+469,24,male,2,own,quite rich,,2080,6,car,good,good,Default: No rule matched
+944,24,male,1,rent,little,little,1546,24,radio/TV,bad,bad,R3: Low checking account category
+1168,31,male,2,own,little,,2775,18,car,bad,good,Default: No rule matched
+41,25,male,2,own,little,,1262,12,radio/TV,good,good,R5: Small credit amount
+320,65,male,0,own,little,little,3394,42,repairs,good,bad,R2: Long loan duration
+442,28,female,2,own,little,little,3660,24,radio/TV,good,bad,R3: Low checking account category
+930,24,male,1,rent,little,little,1546,24,radio/TV,bad,bad,R3: Low checking account category
+1111,33,female,2,rent,little,little,3966,18,car,bad,bad,R3: Low checking account category
+873,21,male,2,rent,moderate,moderate,3031,45,radio/TV,bad,bad,R2: Long loan duration
+1258,25,female,2,rent,,little,1371,24,car,bad,bad,R3: Low checking account category
+569,55,male,3,free,little,moderate,9283,42,car,good,bad,R1: High credit amount
+201,26,female,2,own,little,,2404,18,radio/TV,good,good,Default: No rule matched
+1318,36,male,2,own,little,moderate,3915,27,business,bad,good,Default: No rule matched
+198,37,female,2,rent,quite rich,,1402,12,furniture/equipment,good,good,R5: Small credit amount
+346,25,male,2,own,little,rich,5152,24,radio/TV,good,good,Default: No rule matched
+1267,32,female,3,own,little,moderate,18424,48,vacation/others,bad,bad,R1: High credit amount
+1251,25,female,1,own,little,rich,2327,15,radio/TV,bad,good,Default: No rule matched
+104,44,female,1,rent,little,rich,1881,12,radio/TV,good,good,Default: No rule matched
+899,33,male,2,rent,little,rich,2319,21,education,bad,good,Default: No rule matched
+263,21,male,2,rent,little,,1766,6,furniture/equipment,good,good,Default: No rule matched
+1311,37,female,2,rent,little,little,7685,48,business,bad,bad,R1: High credit amount

@@ -1,0 +1,7 @@
+Rule,Applicants,Share (%)
+R1: High credit amount,26,9.3
+R2: Long loan duration,22,7.9
+R3: Low checking account category,86,30.7
+R4: Rich savings category,15,5.4
+R5: Small credit amount,49,17.5
+Default: No rule matched,82,29.3

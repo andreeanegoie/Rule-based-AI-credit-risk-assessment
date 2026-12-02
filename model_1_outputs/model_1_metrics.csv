@@ -1,0 +1,5 @@
+Metric,Score,Percent
+Accuracy,0.6643,66.43
+Precision (bad),0.6716,67.16
+Recall (bad),0.6429,64.29
+F1-score (bad),0.6569,65.69
