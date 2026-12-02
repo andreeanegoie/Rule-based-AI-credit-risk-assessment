@@ -1,0 +1,15 @@
+Rule,Condition,Weight,In eight-rule version
+C1,"Credit amount > 7,500",2,True
+C2,"Credit amount > 4,500",1,False
+C3,Duration > 36 months,2,True
+C4,Duration > 24 months,1,False
+C5,Checking account = little,2,True
+C6,Savings = little,1,True
+C7,"Amount > 5,000 AND duration > 24",2,True
+C8,Checking = little AND savings = little,1,True
+C9,Housing = rent AND savings = little,1,False
+C10,Job = 0 AND duration > 24,1,False
+C11,Savings = rich,-2,True
+C12,Savings = quite rich,-1,False
+C13,Checking account = rich,-2,False
+C14,"Amount <= 1,500 AND duration <= 12",-2,True

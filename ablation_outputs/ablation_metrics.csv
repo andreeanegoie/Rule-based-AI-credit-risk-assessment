@@ -1,0 +1,9 @@
+,Full 14 rules,Reduced 8 rules
+Accuracy (%),65.0,63.92857142857142
+Precision bad (%),67.79661016949152,67.88990825688074
+Recall bad (%),57.14285714285714,52.85714285714286
+F1 bad (%),62.01550387596899,59.43775100401606
+False negatives,60.0,66.0
+False positives,38.0,35.0
+True negatives,102.0,105.0
+True positives,80.0,74.0

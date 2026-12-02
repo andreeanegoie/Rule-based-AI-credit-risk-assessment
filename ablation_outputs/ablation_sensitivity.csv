@@ -1,0 +1,9 @@
+Version,Change,Predictions changed,Changed (%)
+Full 14 rules,Amount +5%,4,1.4285714285714286
+Full 14 rules,Amount -5%,1,0.35714285714285715
+Full 14 rules,Duration +1 month,21,7.5
+Full 14 rules,Duration -1 month,0,0.0
+Reduced 8 rules,Amount +5%,2,0.7142857142857143
+Reduced 8 rules,Amount -5%,1,0.35714285714285715
+Reduced 8 rules,Duration +1 month,15,5.357142857142857
+Reduced 8 rules,Duration -1 month,0,0.0
