@@ -1,0 +1,9 @@
+Model,Perturbation,Changed predictions,Changed (%)
+Model 1 (simple),Amount +5%,2,0.7142857142857143
+Model 1 (simple),Amount -5%,1,0.35714285714285715
+Model 1 (simple),Duration +1 month,7,2.5
+Model 1 (simple),Duration -1 month,0,0.0
+Model 2 (complex),Amount +5%,4,1.4285714285714286
+Model 2 (complex),Amount -5%,1,0.35714285714285715
+Model 2 (complex),Duration +1 month,21,7.5
+Model 2 (complex),Duration -1 month,0,0.0

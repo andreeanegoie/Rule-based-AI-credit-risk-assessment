@@ -1,0 +1,281 @@
+ID,Age,Sex,Job,Housing,Saving accounts,Checking account,Credit amount,Duration,Purpose,Risk,Model 1 Prediction,Model 1 First Rule,Model 2 Prediction,Model 2 Score,Model 2 Rules Matched,Model 2 Number Matched
+981,22,female,2,own,little,moderate,1670,9,radio/TV,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1346,23,female,2,own,little,,1943,18,repairs,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+880,25,female,2,rent,little,little,1882,18,radio/TV,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+1285,24,male,2,own,little,little,9271,36,car,bad,bad,R1: High credit amount,bad,10,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",7
+701,42,male,2,own,little,little,3446,36,furniture/equipment,bad,bad,R3: Low checking account category,bad,5,C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),4
+490,29,male,2,own,little,moderate,1103,12,radio/TV,good,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+564,24,female,2,own,little,little,4272,20,furniture/equipment,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+608,40,female,2,own,quite rich,,7678,36,furniture/equipment,good,bad,R1: High credit amount,bad,5,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C12: Savings = quite rich (-1)",5
+177,25,male,2,own,little,,1258,24,business,good,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+1330,28,female,2,rent,quite rich,moderate,4113,24,car,bad,good,Default: No rule matched,good,-1,C12: Savings = quite rich (-1),1
+888,36,male,2,rent,little,little,7297,60,business,bad,bad,R2: Long loan duration,bad,11,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1)",8
+678,40,male,1,own,little,little,3939,11,car,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+210,26,male,2,own,little,little,4788,48,car,good,bad,R2: Long loan duration,bad,8,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1)",6
+516,29,female,0,own,,moderate,3990,36,domestic appliances,good,good,Default: No rule matched,good,2,C4: Duration > 24 months (+1) | C10: Job = 0 AND duration > 24 (+1),2
+280,21,female,2,rent,,,1126,18,radio/TV,good,good,R5: Small credit amount,good,0,None,0
+1018,26,male,2,own,little,little,759,12,car,bad,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+318,23,male,1,rent,quite rich,,660,6,repairs,good,good,R5: Small credit amount,good,-3,"C12: Savings = quite rich (-1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+739,52,male,3,own,,moderate,6468,12,radio/TV,bad,good,Default: No rule matched,good,1,"C2: Credit amount > 4,500 (+1)",1
+594,43,male,2,own,,,4042,24,car,good,good,Default: No rule matched,good,0,None,0
+312,46,male,2,own,rich,,1149,18,radio/TV,good,good,R4: Rich savings category,good,-2,C11: Savings = rich (-2),1
+607,24,female,2,rent,little,little,652,12,furniture/equipment,good,bad,R3: Low checking account category,bad,3,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",5
+1178,24,male,2,free,little,little,4605,48,car,bad,bad,R2: Long loan duration,bad,8,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1)",6
+1247,42,male,3,free,little,little,7763,48,car,bad,bad,R1: High credit amount,bad,12,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",8
+496,32,female,2,own,little,moderate,2528,27,business,good,good,Default: No rule matched,good,2,C4: Duration > 24 months (+1) | C6: Savings = little (+1),2
+939,43,male,2,free,little,little,1333,24,car,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+1045,24,female,2,own,little,little,3190,18,radio/TV,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+1105,28,female,2,rent,moderate,moderate,2631,15,car,bad,good,Default: No rule matched,good,0,None,0
+289,32,male,2,rent,moderate,moderate,11760,39,education,good,bad,R1: High credit amount,bad,8,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",5
+448,38,male,1,own,little,moderate,1308,15,repairs,good,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+160,64,female,2,own,little,,1364,10,car,good,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+110,39,female,2,own,little,little,860,6,car,good,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+344,36,male,3,own,,,1238,6,education,good,good,R5: Small credit amount,good,-2,"C14: Amount <= 1,500 AND duration <= 12 (-2)",1
+1185,33,female,2,own,little,little,1131,18,furniture/equipment,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+1163,53,male,3,free,little,little,7865,12,furniture/equipment,bad,bad,R1: High credit amount,bad,7,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1)",5
+1210,30,female,3,own,little,moderate,5096,48,furniture/equipment,bad,bad,R2: Long loan duration,bad,7,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",5
+1172,43,male,2,own,little,moderate,4057,24,furniture/equipment,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1215,29,male,3,rent,moderate,moderate,9034,36,furniture/equipment,bad,bad,R1: High credit amount,bad,6,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",4
+264,36,male,2,own,little,,1542,12,business,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1288,48,male,2,own,little,little,1082,12,car,bad,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+525,23,female,2,rent,little,little,2511,15,car,good,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+592,28,male,2,own,little,,1249,24,car,good,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+1394,54,male,3,own,rich,,4591,24,business,bad,good,R4: Rich savings category,good,-1,"C2: Credit amount > 4,500 (+1) | C11: Savings = rich (-2)",2
+456,28,female,2,own,little,moderate,4221,30,business,good,good,Default: No rule matched,good,2,C4: Duration > 24 months (+1) | C6: Savings = little (+1),2
+127,36,male,2,own,quite rich,,909,36,car,good,good,R5: Small credit amount,good,0,C4: Duration > 24 months (+1) | C12: Savings = quite rich (-1),2
+568,65,male,2,own,,,930,12,radio/TV,good,good,R5: Small credit amount,good,-2,"C14: Amount <= 1,500 AND duration <= 12 (-2)",1
+1070,32,male,2,own,little,little,1938,24,radio/TV,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+205,50,male,2,own,little,,1574,12,furniture/equipment,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+604,27,female,2,own,little,little,2389,18,radio/TV,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+1093,26,female,3,own,little,,10974,36,furniture/equipment,bad,bad,R1: High credit amount,bad,7,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",5
+997,32,female,1,own,moderate,moderate,931,6,car,bad,good,R5: Small credit amount,good,-2,"C14: Amount <= 1,500 AND duration <= 12 (-2)",1
+1352,25,female,1,own,little,moderate,1355,24,car,bad,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+152,55,male,2,own,rich,,1413,12,car,good,good,R4: Rich savings category,good,-4,"C11: Savings = rich (-2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+974,21,male,1,rent,little,little,1987,24,radio/TV,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+1392,27,male,2,own,rich,moderate,10961,48,radio/TV,bad,bad,R1: High credit amount,bad,6,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C11: Savings = rich (-2)",6
+16,44,male,2,own,moderate,moderate,1804,12,car,good,good,Default: No rule matched,good,0,None,0
+119,48,male,2,own,moderate,little,1288,9,repairs,good,bad,R3: Low checking account category,good,0,"C5: Checking account = little (+2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+49,48,male,2,own,,,5190,27,repairs,good,good,Default: No rule matched,bad,4,"C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",3
+680,43,male,1,own,little,,7393,24,car,good,good,Default: No rule matched,good,2,"C2: Credit amount > 4,500 (+1) | C6: Savings = little (+1)",2
+1060,23,female,2,own,little,little,448,6,education,bad,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+1307,21,female,2,rent,little,,2570,27,car,bad,good,Default: No rule matched,bad,3,C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C9: Housing = rent AND savings = little (+1),3
+13,48,male,2,own,little,,2134,9,car,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+610,26,male,2,own,moderate,little,1382,24,business,good,bad,R3: Low checking account category,good,2,C5: Checking account = little (+2),1
+269,33,male,2,own,little,,6070,18,radio/TV,good,good,Default: No rule matched,good,2,"C2: Credit amount > 4,500 (+1) | C6: Savings = little (+1)",2
+1378,24,male,2,own,little,little,9271,36,car,bad,bad,R1: High credit amount,bad,10,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",7
+190,55,female,2,own,little,little,1603,24,radio/TV,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+26,33,female,3,own,little,rich,1474,12,furniture/equipment,good,good,R5: Small credit amount,good,-3,"C6: Savings = little (+1) | C13: Checking account = rich (-2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",3
+884,41,male,1,own,little,moderate,888,12,car,bad,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+1016,34,male,2,own,little,little,3965,42,radio/TV,bad,bad,R2: Long loan duration,bad,7,C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),5
+1053,39,male,3,rent,little,little,3345,24,furniture/equipment,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+665,40,male,0,own,little,moderate,3590,18,business,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+220,32,male,2,own,rich,moderate,2745,21,furniture/equipment,good,good,R4: Rich savings category,good,-2,C11: Savings = rich (-2),1
+892,24,male,2,own,little,little,9271,36,car,bad,bad,R1: High credit amount,bad,10,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",7
+643,25,female,2,own,,moderate,2991,30,radio/TV,good,good,Default: No rule matched,good,1,C4: Duration > 24 months (+1),1
+894,29,female,2,own,little,moderate,959,9,furniture/equipment,bad,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+766,27,male,2,own,little,little,5998,40,education,bad,bad,R2: Long loan duration,bad,10,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",7
+1025,32,male,2,own,little,,1530,18,car,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1325,22,female,2,own,little,moderate,5951,48,radio/TV,bad,bad,R2: Long loan duration,bad,7,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",5
+980,22,male,2,own,little,little,2462,18,furniture/equipment,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+1100,26,male,3,own,little,,4463,36,radio/TV,bad,good,Default: No rule matched,good,2,C4: Duration > 24 months (+1) | C6: Savings = little (+1),2
+397,23,female,2,own,,,996,12,repairs,good,good,R5: Small credit amount,good,-2,"C14: Amount <= 1,500 AND duration <= 12 (-2)",1
+1082,21,female,2,rent,moderate,moderate,3441,30,furniture/equipment,bad,good,Default: No rule matched,good,1,C4: Duration > 24 months (+1),1
+9,28,female,2,rent,little,little,1403,15,car,good,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+914,42,male,3,own,little,,2292,12,business,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+495,41,male,2,own,moderate,moderate,2503,30,business,good,good,Default: No rule matched,good,1,C4: Duration > 24 months (+1),1
+328,29,female,2,own,little,,518,6,radio/TV,good,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+1361,33,female,2,rent,little,little,3966,18,car,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+138,31,male,2,own,little,,1360,15,radio/TV,good,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+827,54,male,2,own,little,little,3051,48,domestic appliances,bad,bad,R2: Long loan duration,bad,7,C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),5
+478,31,male,1,own,moderate,moderate,9857,36,business,good,bad,R1: High credit amount,bad,6,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",4
+599,28,male,2,free,little,,3343,15,furniture/equipment,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+293,39,male,2,own,little,,1473,18,radio/TV,good,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+454,22,male,2,free,little,little,3973,14,car,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+72,61,female,2,own,,,2012,12,education,good,good,Default: No rule matched,good,0,None,0
+588,28,male,1,own,little,,2993,21,car,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+450,32,male,3,own,little,little,1880,18,radio/TV,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+1003,34,male,2,own,little,little,6999,48,radio/TV,bad,bad,R2: Long loan duration,bad,10,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",7
+935,29,male,2,own,little,little,5179,36,furniture/equipment,bad,bad,R3: Low checking account category,bad,8,"C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",6
+550,60,male,3,own,,moderate,6468,20,car,good,good,Default: No rule matched,good,1,"C2: Credit amount > 4,500 (+1)",1
+748,20,male,2,own,moderate,little,674,12,radio/TV,bad,bad,R3: Low checking account category,good,0,"C5: Checking account = little (+2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+173,39,male,2,own,little,little,2522,30,radio/TV,good,bad,R3: Low checking account category,bad,5,C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),4
+1393,30,female,3,own,little,moderate,5096,48,furniture/equipment,bad,bad,R2: Long loan duration,bad,7,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",5
+308,47,male,1,own,little,moderate,958,12,car,good,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+61,47,male,2,own,quite rich,,1213,15,radio/TV,good,good,R5: Small credit amount,good,-1,C12: Savings = quite rich (-1),1
+96,34,male,3,own,little,moderate,1860,12,car,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+931,25,female,2,own,,moderate,2762,12,furniture/equipment,bad,good,Default: No rule matched,good,0,None,0
+1153,44,male,2,own,little,little,1553,18,furniture/equipment,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+200,32,male,2,own,little,,2697,9,radio/TV,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+253,23,female,0,rent,quite rich,moderate,3758,24,radio/TV,good,good,Default: No rule matched,good,-1,C12: Savings = quite rich (-1),1
+799,29,male,2,own,little,little,6887,36,education,bad,bad,R3: Low checking account category,bad,8,"C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",6
+250,37,male,1,own,little,rich,3949,10,car,good,good,Default: No rule matched,good,-1,C6: Savings = little (+1) | C13: Checking account = rich (-2),2
+191,36,male,3,free,little,little,5302,18,car,good,bad,R3: Low checking account category,bad,5,"C2: Credit amount > 4,500 (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1)",4
+875,55,male,2,free,rich,,1555,12,repairs,bad,good,R4: Rich savings category,good,-2,C11: Savings = rich (-2),1
+869,35,female,2,own,,little,1381,24,car,bad,bad,R3: Low checking account category,good,2,C5: Checking account = little (+2),1
+584,21,female,2,own,,,886,12,radio/TV,good,good,R5: Small credit amount,good,-2,"C14: Amount <= 1,500 AND duration <= 12 (-2)",1
+1381,31,male,2,own,,little,6350,30,furniture/equipment,bad,bad,R3: Low checking account category,bad,6,"C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C7: Amount > 5,000 AND duration > 24 (+2)",4
+655,23,female,2,own,little,little,1498,12,radio/TV,good,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+301,35,male,3,own,little,,7253,33,car,good,good,Default: No rule matched,bad,5,"C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",4
+612,29,male,1,own,little,little,3590,12,furniture/equipment,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+239,34,female,2,own,rich,,1525,24,car,good,good,R4: Rich savings category,good,-2,C11: Savings = rich (-2),1
+195,38,female,2,own,little,,1533,24,radio/TV,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1075,24,male,2,free,little,little,4605,48,car,bad,bad,R2: Long loan duration,bad,8,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1)",6
+326,55,female,3,own,,rich,1424,12,furniture/equipment,good,good,R5: Small credit amount,good,-4,"C13: Checking account = rich (-2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+7,61,male,1,own,rich,,3059,12,radio/TV,good,good,R4: Rich savings category,good,-2,C11: Savings = rich (-2),1
+752,29,female,2,own,little,little,3959,15,car,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+960,42,male,2,free,little,moderate,6288,60,education,bad,bad,R2: Long loan duration,bad,7,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",5
+1259,52,male,3,own,,moderate,6468,12,radio/TV,bad,good,Default: No rule matched,good,1,"C2: Credit amount > 4,500 (+1)",1
+1047,61,male,2,own,rich,moderate,1512,15,repairs,bad,good,R4: Rich savings category,good,-2,C11: Savings = rich (-2),1
+651,43,male,1,own,little,little,1344,12,car,good,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+20,42,female,2,rent,rich,rich,409,12,radio/TV,good,good,R4: Rich savings category,good,-6,"C11: Savings = rich (-2) | C13: Checking account = rich (-2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",3
+489,50,male,2,rent,quite rich,,1236,6,car,good,good,R5: Small credit amount,good,-3,"C12: Savings = quite rich (-1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+509,41,female,1,own,rich,,250,6,car,good,good,R4: Rich savings category,good,-4,"C11: Savings = rich (-2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+1130,29,male,2,own,little,little,6887,36,education,bad,bad,R3: Low checking account category,bad,8,"C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",6
+1199,34,male,1,own,little,little,11998,30,repairs,bad,bad,R1: High credit amount,bad,10,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",7
+1149,66,male,1,own,quite rich,moderate,766,12,radio/TV,bad,good,R5: Small credit amount,good,-3,"C12: Savings = quite rich (-1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+710,28,male,3,own,little,moderate,4249,30,car,bad,good,Default: No rule matched,good,2,C4: Duration > 24 months (+1) | C6: Savings = little (+1),2
+1389,34,male,2,own,little,little,6999,48,radio/TV,bad,bad,R2: Long loan duration,bad,10,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",7
+1234,35,male,2,free,little,little,3386,12,car,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+520,23,male,1,own,little,moderate,1048,10,radio/TV,good,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+540,26,female,2,rent,,little,2812,24,car,good,bad,R3: Low checking account category,good,2,C5: Checking account = little (+2),1
+1368,22,female,2,own,little,,1808,18,furniture/equipment,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+418,36,male,2,rent,little,little,2799,9,car,good,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+872,21,male,1,rent,little,little,1987,24,radio/TV,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+663,30,female,2,own,quite rich,moderate,8358,48,car,good,bad,R1: High credit amount,bad,7,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C12: Savings = quite rich (-1)",6
+1007,41,male,2,own,little,little,2712,36,furniture/equipment,bad,bad,R3: Low checking account category,bad,5,C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),4
+252,23,male,2,own,little,moderate,882,13,radio/TV,good,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+437,22,female,2,rent,little,little,1858,12,furniture/equipment,good,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+1051,53,male,2,free,little,little,7119,48,furniture/equipment,bad,bad,R2: Long loan duration,bad,10,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",7
+1170,25,female,2,rent,,little,1371,24,car,bad,bad,R3: Low checking account category,good,2,C5: Checking account = little (+2),1
+5,53,male,2,own,quite rich,,2835,24,furniture/equipment,good,good,Default: No rule matched,good,-1,C12: Savings = quite rich (-1),1
+973,20,female,1,rent,little,moderate,2718,24,car,bad,good,Default: No rule matched,good,2,C6: Savings = little (+1) | C9: Housing = rent AND savings = little (+1),2
+1254,39,male,2,free,,rich,1271,15,radio/TV,bad,good,R5: Small credit amount,good,-2,C13: Checking account = rich (-2),1
+1193,36,male,2,own,little,little,1372,12,car,bad,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+1208,47,male,1,own,little,little,1217,18,domestic appliances,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+321,39,male,3,own,little,,1884,12,car,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1398,47,male,1,own,little,little,1217,18,domestic appliances,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+1341,21,male,2,rent,moderate,moderate,3031,45,radio/TV,bad,bad,R2: Long loan duration,bad,3,C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1),2
+534,24,male,1,own,little,little,2214,12,radio/TV,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+1308,42,male,2,free,little,moderate,6288,60,education,bad,bad,R2: Long loan duration,bad,7,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",5
+259,28,male,2,own,little,,776,12,radio/TV,good,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+736,30,male,2,own,little,moderate,1056,18,car,bad,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+890,28,male,2,rent,little,little,6199,12,radio/TV,bad,bad,R3: Low checking account category,bad,6,"C2: Credit amount > 4,500 (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1)",5
+1061,21,male,2,rent,little,little,902,12,education,bad,bad,R3: Low checking account category,bad,3,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",5
+575,43,male,3,own,little,little,15857,36,vacation/others,good,bad,R1: High credit amount,bad,10,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",7
+954,39,female,2,own,little,moderate,1188,21,business,bad,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+434,37,male,2,rent,little,little,3676,6,car,good,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+763,25,male,2,rent,moderate,moderate,1264,15,car,bad,good,R5: Small credit amount,good,0,None,0
+265,27,male,2,own,little,,3850,18,car,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+390,37,female,2,own,little,moderate,3612,18,furniture/equipment,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+785,31,male,1,own,little,little,3108,30,furniture/equipment,bad,bad,R3: Low checking account category,bad,5,C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),4
+1295,29,male,2,rent,little,little,11816,45,business,bad,bad,R1: High credit amount,bad,13,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1)",9
+1355,36,male,2,rent,little,little,7297,60,business,bad,bad,R2: Long loan duration,bad,11,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1)",8
+1195,23,female,3,rent,little,moderate,11560,24,car,bad,bad,R1: High credit amount,bad,5,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C6: Savings = little (+1) | C9: Housing = rent AND savings = little (+1)",4
+672,47,male,2,own,little,moderate,2353,21,car,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1349,23,male,0,own,,moderate,14555,6,car,bad,bad,R1: High credit amount,bad,3,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1)",2
+1194,24,female,2,rent,rich,moderate,433,6,education,bad,good,R4: Rich savings category,good,-4,"C11: Savings = rich (-2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+545,25,female,2,own,little,little,3509,18,radio/TV,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+780,24,female,2,rent,little,little,1207,24,car,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+92,24,male,1,rent,little,,1768,12,furniture/equipment,good,good,Default: No rule matched,good,2,C6: Savings = little (+1) | C9: Housing = rent AND savings = little (+1),2
+524,28,male,1,own,little,little,1797,13,business,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+784,28,male,2,own,little,,2169,18,business,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+775,30,male,3,own,little,little,1823,24,radio/TV,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+801,23,female,2,rent,little,little,2406,30,furniture/equipment,bad,bad,R3: Low checking account category,bad,6,C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),5
+709,24,female,2,rent,rich,moderate,433,6,education,bad,good,R4: Rich savings category,good,-4,"C11: Savings = rich (-2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+1245,31,male,1,own,little,moderate,1928,18,furniture/equipment,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1283,35,female,2,free,little,little,1198,6,education,bad,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+1294,24,male,2,own,little,little,9629,36,car,bad,bad,R1: High credit amount,bad,10,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",7
+1027,44,male,2,own,little,little,1553,18,furniture/equipment,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+374,37,female,2,own,little,little,609,6,car,good,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+192,57,female,1,free,little,,2748,12,education,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+21,34,male,2,own,little,moderate,2415,7,radio/TV,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+639,27,male,2,own,,moderate,3711,36,education,good,good,Default: No rule matched,good,1,C4: Duration > 24 months (+1),1
+331,29,female,3,own,little,,2679,24,car,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+22,36,male,2,own,rich,moderate,1913,18,business,good,good,R4: Rich savings category,good,-2,C11: Savings = rich (-2),1
+1224,30,male,2,own,little,moderate,1056,18,car,bad,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+581,38,male,2,free,,moderate,6681,48,business,good,bad,R2: Long loan duration,bad,6,"C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",4
+1266,23,female,1,own,little,little,976,18,car,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+488,28,male,2,own,little,,2284,24,radio/TV,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1161,31,male,2,own,moderate,,3621,24,radio/TV,bad,good,Default: No rule matched,good,0,None,0
+1395,55,male,2,own,little,little,6872,24,furniture/equipment,bad,bad,R3: Low checking account category,bad,5,"C2: Credit amount > 4,500 (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1)",4
+1272,30,female,2,own,moderate,,1864,18,education,bad,good,Default: No rule matched,good,0,None,0
+908,31,male,2,own,,little,6350,30,furniture/equipment,bad,bad,R3: Low checking account category,bad,6,"C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C7: Amount > 5,000 AND duration > 24 (+2)",4
+475,37,male,2,free,,,2279,12,radio/TV,good,good,Default: No rule matched,good,0,None,0
+93,63,male,2,free,little,rich,781,10,car,good,good,R5: Small credit amount,good,-3,"C6: Savings = little (+1) | C13: Checking account = rich (-2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",3
+1328,43,male,2,rent,little,little,4843,12,car,bad,bad,R3: Low checking account category,bad,6,"C2: Credit amount > 4,500 (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1)",5
+1319,23,female,1,rent,little,little,3234,24,furniture/equipment,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+1072,32,female,3,own,little,moderate,18424,48,vacation/others,bad,bad,R1: High credit amount,bad,9,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",6
+405,34,male,2,own,rich,,2578,24,radio/TV,good,good,R4: Rich savings category,good,-2,C11: Savings = rich (-2),1
+896,61,male,2,own,rich,moderate,1512,15,repairs,bad,good,R4: Rich savings category,good,-2,C11: Savings = rich (-2),1
+109,30,male,2,own,moderate,moderate,3566,48,business,good,bad,R2: Long loan duration,bad,3,C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1),2
+125,36,male,2,own,quite rich,,1262,15,domestic appliances,good,good,R5: Small credit amount,good,-1,C12: Savings = quite rich (-1),1
+764,27,male,3,own,little,moderate,14027,60,car,bad,bad,R1: High credit amount,bad,9,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",6
+867,42,female,2,own,little,moderate,3804,36,radio/TV,bad,good,Default: No rule matched,good,2,C4: Duration > 24 months (+1) | C6: Savings = little (+1),2
+196,25,male,2,own,,,999,24,radio/TV,good,good,R5: Small credit amount,good,0,None,0
+802,33,male,2,own,little,moderate,1245,18,radio/TV,bad,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+67,30,male,3,own,moderate,little,2249,18,car,good,bad,R3: Low checking account category,good,2,C5: Checking account = little (+2),1
+1033,31,male,2,rent,little,little,3161,24,business,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+1076,46,male,2,own,little,little,697,12,car,bad,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+203,29,male,3,rent,moderate,,1901,24,radio/TV,good,good,Default: No rule matched,good,0,None,0
+357,26,male,2,rent,little,,3518,6,car,good,good,Default: No rule matched,good,2,C6: Savings = little (+1) | C9: Housing = rent AND savings = little (+1),2
+692,37,male,1,own,,,3565,12,education,good,good,Default: No rule matched,good,0,None,0
+70,20,male,2,rent,,rich,3617,24,furniture/equipment,good,good,Default: No rule matched,good,-2,C13: Checking account = rich (-2),1
+180,26,male,2,own,little,rich,1925,24,furniture/equipment,good,good,Default: No rule matched,good,-1,C6: Savings = little (+1) | C13: Checking account = rich (-2),2
+216,46,male,3,own,,,7629,48,business,good,bad,R1: High credit amount,bad,8,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",5
+1116,36,male,2,own,little,little,1372,12,car,bad,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+447,34,female,2,own,little,,1493,12,radio/TV,good,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+212,49,female,2,own,little,moderate,1092,12,radio/TV,good,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+751,57,male,3,free,little,moderate,14318,36,car,bad,bad,R1: High credit amount,bad,7,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",5
+291,46,male,2,own,little,little,2348,36,furniture/equipment,good,bad,R3: Low checking account category,bad,5,C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),4
+62,24,female,1,rent,moderate,,1568,18,business,good,good,Default: No rule matched,good,0,None,0
+917,29,male,2,own,little,little,5179,36,furniture/equipment,bad,bad,R3: Low checking account category,bad,8,"C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1)",6
+829,30,male,2,free,quite rich,little,3349,24,furniture/equipment,bad,bad,R3: Low checking account category,good,1,C5: Checking account = little (+2) | C12: Savings = quite rich (-1),2
+149,43,male,2,own,little,,1935,12,furniture/equipment,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+626,38,male,1,own,little,little,2171,12,car,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+444,47,male,2,own,little,,1393,12,education,good,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+103,35,male,2,own,,moderate,2728,15,radio/TV,good,good,Default: No rule matched,good,0,None,0
+1256,34,male,2,own,little,little,3965,42,radio/TV,bad,bad,R2: Long loan duration,bad,7,C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),5
+277,26,male,2,own,little,rich,1330,12,car,good,good,R5: Small credit amount,good,-3,"C6: Savings = little (+1) | C13: Checking account = rich (-2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",3
+6,35,male,3,rent,little,moderate,6948,36,car,good,good,Default: No rule matched,bad,6,"C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C9: Housing = rent AND savings = little (+1)",5
+28,37,male,2,own,little,rich,1225,10,domestic appliances,good,good,R5: Small credit amount,good,-3,"C6: Savings = little (+1) | C13: Checking account = rich (-2) | C14: Amount <= 1,500 AND duration <= 12 (-2)",3
+926,33,male,2,own,little,moderate,1245,18,radio/TV,bad,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+1152,31,male,2,own,,little,6350,30,furniture/equipment,bad,bad,R3: Low checking account category,bad,6,"C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C7: Amount > 5,000 AND duration > 24 (+2)",4
+632,33,female,1,rent,,,2186,15,furniture/equipment,good,good,Default: No rule matched,good,0,None,0
+242,75,male,3,free,little,little,6615,24,car,good,bad,R3: Low checking account category,bad,5,"C2: Credit amount > 4,500 (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1)",4
+1385,22,female,2,own,little,,1808,18,furniture/equipment,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1139,33,male,1,own,little,little,2579,12,car,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+145,27,male,1,own,little,little,1168,12,car,good,bad,R3: Low checking account category,good,2,"C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",4
+811,34,female,1,free,little,moderate,1837,24,education,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+823,66,male,1,own,quite rich,moderate,766,12,radio/TV,bad,good,R5: Small credit amount,good,-3,"C12: Savings = quite rich (-1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+886,34,female,2,own,little,little,1842,36,car,bad,bad,R3: Low checking account category,bad,5,C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),4
+1169,26,male,3,own,little,,4463,36,radio/TV,bad,good,Default: No rule matched,good,2,C4: Duration > 24 months (+1) | C6: Savings = little (+1),2
+363,32,male,1,own,little,moderate,1301,18,radio/TV,good,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+1148,23,male,1,own,little,moderate,1246,24,car,bad,good,R5: Small credit amount,good,1,C6: Savings = little (+1),1
+1217,21,female,2,rent,little,,2570,27,car,bad,good,Default: No rule matched,bad,3,C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C9: Housing = rent AND savings = little (+1),3
+1043,35,female,2,own,little,little,2439,24,radio/TV,bad,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+387,26,male,2,own,moderate,,1311,24,radio/TV,good,good,R5: Small credit amount,good,0,None,0
+634,42,male,2,free,,,10477,36,car,good,bad,R1: High credit amount,bad,6,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C4: Duration > 24 months (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",4
+136,65,male,2,own,little,little,571,21,car,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+1386,30,male,3,own,moderate,moderate,1919,30,radio/TV,bad,good,Default: No rule matched,good,1,C4: Duration > 24 months (+1),1
+499,37,male,1,own,little,moderate,2118,9,radio/TV,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+469,24,male,2,own,quite rich,,2080,6,car,good,good,Default: No rule matched,good,-1,C12: Savings = quite rich (-1),1
+944,24,male,1,rent,little,little,1546,24,radio/TV,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+1168,31,male,2,own,little,,2775,18,car,bad,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+41,25,male,2,own,little,,1262,12,radio/TV,good,good,R5: Small credit amount,good,-1,"C6: Savings = little (+1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+320,65,male,0,own,little,little,3394,42,repairs,good,bad,R2: Long loan duration,bad,8,C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C10: Job = 0 AND duration > 24 (+1),6
+442,28,female,2,own,little,little,3660,24,radio/TV,good,bad,R3: Low checking account category,bad,4,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1),3
+930,24,male,1,rent,little,little,1546,24,radio/TV,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+1111,33,female,2,rent,little,little,3966,18,car,bad,bad,R3: Low checking account category,bad,5,C5: Checking account = little (+2) | C6: Savings = little (+1) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1),4
+873,21,male,2,rent,moderate,moderate,3031,45,radio/TV,bad,bad,R2: Long loan duration,bad,3,C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1),2
+1258,25,female,2,rent,,little,1371,24,car,bad,bad,R3: Low checking account category,good,2,C5: Checking account = little (+2),1
+569,55,male,3,free,little,moderate,9283,42,car,good,bad,R1: High credit amount,bad,9,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",6
+201,26,female,2,own,little,,2404,18,radio/TV,good,good,Default: No rule matched,good,1,C6: Savings = little (+1),1
+1318,36,male,2,own,little,moderate,3915,27,business,bad,good,Default: No rule matched,good,2,C4: Duration > 24 months (+1) | C6: Savings = little (+1),2
+198,37,female,2,rent,quite rich,,1402,12,furniture/equipment,good,good,R5: Small credit amount,good,-3,"C12: Savings = quite rich (-1) | C14: Amount <= 1,500 AND duration <= 12 (-2)",2
+346,25,male,2,own,little,rich,5152,24,radio/TV,good,good,Default: No rule matched,good,0,"C2: Credit amount > 4,500 (+1) | C6: Savings = little (+1) | C13: Checking account = rich (-2)",3
+1267,32,female,3,own,little,moderate,18424,48,vacation/others,bad,bad,R1: High credit amount,bad,9,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2)",6
+1251,25,female,1,own,little,rich,2327,15,radio/TV,bad,good,Default: No rule matched,good,-1,C6: Savings = little (+1) | C13: Checking account = rich (-2),2
+104,44,female,1,rent,little,rich,1881,12,radio/TV,good,good,Default: No rule matched,good,0,C6: Savings = little (+1) | C9: Housing = rent AND savings = little (+1) | C13: Checking account = rich (-2),3
+899,33,male,2,rent,little,rich,2319,21,education,bad,good,Default: No rule matched,good,0,C6: Savings = little (+1) | C9: Housing = rent AND savings = little (+1) | C13: Checking account = rich (-2),3
+263,21,male,2,rent,little,,1766,6,furniture/equipment,good,good,Default: No rule matched,good,2,C6: Savings = little (+1) | C9: Housing = rent AND savings = little (+1),2
+1311,37,female,2,rent,little,little,7685,48,business,bad,bad,R1: High credit amount,bad,13,"C1: Credit amount > 7,500 (+2) | C2: Credit amount > 4,500 (+1) | C3: Duration > 36 months (+2) | C4: Duration > 24 months (+1) | C5: Checking account = little (+2) | C6: Savings = little (+1) | C7: Amount > 5,000 AND duration > 24 (+2) | C8: Checking = little AND savings = little (+1) | C9: Housing = rent AND savings = little (+1)",9
