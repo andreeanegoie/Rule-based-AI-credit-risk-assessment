@@ -1,0 +1,13 @@
+Model,Change,Good to bad,Bad to good,Total changed,Pct changed
+5 sequential,Amount +5%,2,0,2,0.7142857142857143
+5 sequential,Amount -5%,0,1,1,0.35714285714285715
+5 sequential,Duration +1 month,7,0,7,2.5
+5 sequential,Duration -1 month,0,0,0,0.0
+8 weighted,Amount +5%,2,0,2,0.7142857142857143
+8 weighted,Amount -5%,0,1,1,0.35714285714285715
+8 weighted,Duration +1 month,15,0,15,5.357142857142857
+8 weighted,Duration -1 month,0,0,0,0.0
+14 weighted,Amount +5%,4,0,4,1.4285714285714286
+14 weighted,Amount -5%,0,1,1,0.35714285714285715
+14 weighted,Duration +1 month,21,0,21,7.5
+14 weighted,Duration -1 month,0,0,0,0.0
